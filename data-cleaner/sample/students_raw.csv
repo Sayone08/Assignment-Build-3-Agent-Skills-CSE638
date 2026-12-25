@@ -1,0 +1,28 @@
+student_id,name,department,age,score,attendance
+001,Arif,CSE,23,86,74
+002,Nadia,EEE,23,82,90
+003,Rafi,BBA,,90,70
+004,Sadia,EEE,21,87,77
+005,Tanvir,CSE,24,82,87
+006,Mim,BBA,22,NA,90
+007,Sakib,CSE,20,92,74
+008,Lamia,BBA,120,52,91
+009,Jamil,CSE,20,89,71
+010,Orin,EEE,25,53,
+011,Hasib,EEE,22,90,93
+012,Priya,EEE,24,79,82
+013,Nayeem,BBA,25,absent,84
+014,Ritu,CSE,21,58,71
+015,Fahim,CSE,22,65,78
+016,Anika,BBA,22,999,97
+017,Shuvo,EEE,22,84,96
+018,Tisha,EEE,23,74,87
+019,  Imran  ,BBA,22,89,77
+020,Jui,EEE,24,53,97
+021,Rakib,?,23,94,92
+022,Sumi,CSE,24,72,100
+023,Asif,BBA,23,88,73
+024,Nila,BBA,24,65,90
+002,Nadia,EEE,23,82,90
+011,Hasib,EEE,22,90,93
+019,  Imran  ,BBA,22,89,77
